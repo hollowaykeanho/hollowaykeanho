@@ -2053,6 +2053,13 @@ processes, pipelines, frameworks, case studies, and more.
 Research into computing fundamentals, programming paradigms, algorithmic design,
 systems control, software architecture, and hardware integration.
 
+* **2026-12-03 NSA Post-Quantum Advisory - Interpreted** - *The 2026-12-03 US
+  Cryptographic Advisory Interpreted into Plain Language with Tested Migration
+  Instructions.* |
+  [Zenodo.org (Official)](https://doi.org/10.5281/zenodo.24889722) |
+  [GitHub](https://github.com/chewkeanho/research-2026-12-03-nsa-advisory) |
+  [Internal (Private URL)](/ChewKeanHo/research-2026-12-03-nsa-advisory) |
+  [Internal Workspace (Private URL)](/ChewKeanHo/workspaces-research-2026-12-03-nsa-advisory)
 * **Case-Study Deployment of AI Assistant for Commercial Work** - *A one-time
   research on artificial intelligences deployment in commercial work.* |
   [Zenodo.org (Official)](https://doi.org/10.5281/zenodo.7726411) |
